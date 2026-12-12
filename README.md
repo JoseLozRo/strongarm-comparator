@@ -183,13 +183,3 @@ To reproduce: build `strongarm`, create the symbol, build `strongarm_tb`, add th
 - Sweep input common-mode and clock frequency.
 - Compare the measured $\tau$ against a hand estimate from $C/g_m$.
 
----
-
-## Open items before publishing (delete this section when done)
-
-- [ ] Put the three screenshots in `images/` with these exact names: `strongARMSchematic.png`, `strongARMTb.png`, `wafeform_STRONGARM.png`.
-- [ ] Add a plot of `t_dec` versus `dv` on a log axis (`images/tdec_vs_dv.png`) and link it in Section 5.1.
-- [ ] Verify the 0.7 V turning point against the PMOS threshold in the model file.
-- [ ] Confirm zero static current with a DC or clock-low current check.
-- [ ] Re-run the 10 mV point under identical input conditions in both sweeps, or keep the note in 5.2.
-- [ ] Add the GitHub link to the resume once the repo is public.
